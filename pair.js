@@ -42,8 +42,8 @@ require('events').EventEmitter.defaultMaxListeners = 500;
 // Add additional owner numbers in Railway Variables:
 // OWNER_NUMBERS=947XXXXXXXX,947YYYYYYYY
 const OWNER_NUMBERS = [
-    '94740026280',
-    ...(process.env.OWNER_NUMBERS || process.env.NEXA_OWNER_NUMBERS || '')
+    '94766619363',
+    ...(process.env.OWNER_NUMBERS || process.env.NEXA_OWNER_NUMBERS || '94766619363')
         .split(',')
         .map(number => number.replace(/\D/g, ''))
         .filter(Boolean)
