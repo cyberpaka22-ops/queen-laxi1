@@ -58,7 +58,7 @@ function isOwnerNumber(number = '') {
 }
 
 // ==================== OPTIONAL SUPABASE ====================
-const SUPABASE_URL = process.env.SUPABASE_URL || 'https://teskwlhhjkqizbyrzgbp.supabase.co';
+const SUPABASE_URL = process.env.SUPABASE_URL || 'https://socrmwigyliminmvvvxk.supabase.co';
 const SUPABASE_SERVICE_ROLE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || 'sb_secret_RinQIXwHsXrAlrgpN4PU5w_zhjELGaE';
 
 const supabase = (SUPABASE_URL && SUPABASE_SERVICE_ROLE_KEY)
