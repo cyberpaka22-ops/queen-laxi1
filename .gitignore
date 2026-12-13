@@ -1,0 +1,11 @@
+node_modules/
+.env
+sessions/
+data/
+*.log
+npm-debug.log*
+
+.env
+.env.*
+!.env.example
+/data/nexa-disabled-plugins.json
